@@ -1,0 +1,27 @@
+name: enrich-matched-bg
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  # core
+  - python=3.11
+  - bedtools>=2.30
+  - ucsc-bigwigaverageoverbed
+
+  # python stack for matching
+  - numpy
+  - pandas
+  - scikit-learn
+
+  # common genomics utilities (optional but useful)
+  - samtools
+  - htslib
+  - tabix
+  - bcftools
+
+  # convenience/debugging
+  - coreutils
+  - gawk
+  - sed
+  - grep
+

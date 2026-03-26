@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+
+# Runtime output
+logs/
+work/
+
+# Large data files
+data/foreground/
+data/background/
+data/target/
+data/resources/*.bigWig
+data/resources/*.fa
+data/resources/*.fai
+
+# Temp files
+*.tmp
+*.swp
